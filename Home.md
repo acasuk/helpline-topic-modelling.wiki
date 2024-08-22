@@ -1,0 +1,1 @@
+Welcome to the Helpline topic modelling wiki!  This is where we will keep various notes, plans and knowledge related to the project so that all contributors can access them.
